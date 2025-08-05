@@ -1,0 +1,8 @@
+{
+  "name": " AI-Powered Image Recognition ( Defect Detection)",
+  "description": "An AI-powered application for defect detection by HERE AND NOW AI. designed with passion for innovation. Upload images or use your webcam to find scratches, dents, cracks, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
